@@ -1,0 +1,16 @@
+alias netreset='sudo resolvectl flush-caches && sudo systemctl restart NetworkManager'
+alias lsa='ls -la'
+
+#Alias func voltar os cd
+cd() { 
+  if [[ "$1" =~ ^[0-9]+$ ]]; then 
+   local levels=$1 
+   local path="" 
+   for ((i=0; i<levels; i++)); do 
+    path="../$path" 
+   done 
+   builtin cd "$path" 
+  else 
+   builtin cd "$@" 
+  fi 
+}
