@@ -1,6 +1,7 @@
 alias netreset='sudo resolvectl flush-caches && sudo systemctl restart NetworkManager'
 alias lsa='ls -la'
 alias dotpush='cd ~/dotfiles && git add . && git commit -m ''Updates'' && git push'
+alias c='clear'
 
 #Alias func voltar os cd
 cd() { 
