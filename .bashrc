@@ -25,3 +25,8 @@ fi
 
 # Load aliases
 [ -f "$HOME/.aliases" ] && source "$HOME/.aliases"
+export MOZ_ENABLE_WAYLAND=0
+export PATH=$PATH:/opt/wine-stable/bin
+
+# npm global (pacotes -g do usuario, sem sudo)
+export PATH="$HOME/.npm-global/bin:$PATH"
